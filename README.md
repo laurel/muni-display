@@ -1,7 +1,7 @@
 # Muni arrivals display
 
 ESPHome firmware that turns a Waveshare **ESP32-P4-WIFI6-Touch-LCD-4C** (4" round, 720×720)
-into a countdown for one Muni line at one stop. As configured, it shows the next two
+into a countdown for one San Francisco Muni line at one stop. As configured, it shows the next two
 **5 Fulton** buses on Market St between 5th & 4th Sts (stop 15644), using the
 [511.org](https://511.org/open-data/transit) Stop Monitoring API.
 
